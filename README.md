@@ -136,10 +136,10 @@ I’m currently seeking **SDE / Software Engineering internship opportunities** 
 
 ### 📈 Problem Solving
 
-- **950+** problems solved on LeetCode
-- **LeetCode Max Rating:** 1873
-- **CodeChef Rating:** 1867
-- **CodeChef:** 3★
+- **500+** problems solved on LeetCode
+- **LeetCode Max Rating:** 1952
+- **CodeChef Rating:** 1884
+- **CodeChef:** 4★
 - Regular participant in competitive programming contests
 - Strong focus on **DSA, problem solving, and algorithmic optimization**
 

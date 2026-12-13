@@ -22,17 +22,52 @@
 
 ---
 
-## 🚀 About Me
 
-I’m a passionate and self-driven tech enthusiast with a strong foundation in **full-stack web development** using **HTML, CSS, JavaScript, React, Node.js, and Express**, complemented by **Machine Learning, Deep Learning, and Generative AI**.
+## 👨‍💻 About Me
 
-I have a solid grasp of **core CS concepts** including **Data Structures & Algorithms, Object-Oriented Programming, DBMS, Operating Systems, Computer Networks**, and programming in **C/C++, JavaScript, and Python**.
+I engineer **fault-tolerant backend systems, distributed infrastructure, and full-stack applications**—and I enjoy digging into the internals of how databases, consensus protocols, and modern AI workflows behave at scale.
 
-I enjoy building practical projects, solving algorithmic problems, contributing to open-source projects, and exploring **backend development, distributed systems, and modern web technologies**.
-
-I’m currently seeking **SDE / Software Engineering internship opportunities** where I can apply my skills, contribute to impactful projects, and grow in a fast-paced, collaborative environment.
+- 💼 **Ex-SDE Intern @ Recrivio Technologies** — Engineered Node.js/Express REST APIs, cut PostgreSQL query latency by **20%** via composite indexing, and shipped 12+ React/Redux components.
+- 🌍 **Open-Source Contributor @ ImprovedTube (850K+ users)** — Resolved DOM/playback race conditions and reduced client-side memory overhead by **15%**.
+- 🤖 **Amazon ML Summer School '26 Fellow** — Selected in the **top 5% nationwide**; built Python pipelines across Deep Learning, NLP, and Probabilistic Forecasting.
+- 🏆 **Competitive Programmer** — **LeetCode Knight** (Max Rating: **1978**, **950+** solved), **CodeChef 4★**, and **Flipkart GRiD 8.0 National Semi-Finalist**.
+- 🎓 **Education** — B.Tech in Computer Science & Engineering, **IIIT Bhagalpur** (`2023 – 2027`).
 
 ---
+
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚡ Distributed Raft Consensus Engine</h3>
+      <p>Fault-tolerant distributed key-value store implementing the <strong>Raft consensus algorithm</strong> from scratch with a live React telemetry visualizer.</p>
+      <p><strong>Highlights:</strong> Leader election, log replication, TCP/RPC networking, BoltDB WAL persistence, containerized multi-node Docker Compose cluster.</p>
+      <p><code>Go</code> <code>TCP/RPC</code> <code>BoltDB</code> <code>Docker</code> <code>React</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏢 CompanyOS</h3>
+      <p>Multi-tenant enterprise workspace and operations platform built for real-time team management and hiring pipelines.</p>
+      <p><strong>Highlights:</strong> 4-tier RBAC, sub-10ms Redis caching, Socket.io real-time events, review-gated workflows, geo-fenced attendance, and ATS portal.</p>
+      <p><code>MERN</code> <code>Redis</code> <code>Socket.io</code> <code>JWT</code> <code>Tailwind CSS</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏦 Bank Transaction Engine</h3>
+      <p>Double-entry financial ledger backend engineered for atomic money movement and safe retries under concurrency.</p>
+      <p><strong>Highlights:</strong> ACID row-level locking, idempotency keys, JWT/bcrypt auth, AES-encrypted QR payments, and React + Recharts analytics.</p>
+      <p><code>Node.js</code> <code>Express</code> <code>PostgreSQL</code> <code>MongoDB</code> <code>React</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📝 AI-Powered Blog Management Platform</h3>
+      <p>Full-stack publishing platform with AI-assisted content workflows, media optimization, and role-based moderation.</p>
+      <p><strong>Highlights:</strong> Gemini API integration, JWT authentication, draft lifecycle management, nested comments, and ImageKit media processing.</p>
+      <p><code>React</code> <code>Node.js</code> <code>MongoDB</code> <code>Gemini API</code> <code>ImageKit</code></p>
+    </td>
+  </tr>
+</table>
+
 
 ## 🛠️ Tech Stack
 
@@ -45,18 +80,6 @@ I’m currently seeking **SDE / Software Engineering internship opportunities** 
 | **Cloud, DevOps & Tools** | <img src="https://skillicons.dev/icons?i=docker,aws,git,github,linux,bash,postman,vercel" height="32" /> |
 | **Core CS** | `DSA` · `System Design (HLD/LLD)` · `Distributed Systems` · `DBMS & ACID` · `OS` · `Computer Networks` |
 
-### 🧠 Core Computer Science
-
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- Database Management Systems
-- Operating Systems
-- Computer Networks
-- System Design
-- Distributed Systems
-- REST APIs
-- ACID Transactions
-
 ---
 
 ## 🎓 Education
@@ -68,129 +91,6 @@ I’m currently seeking **SDE / Software Engineering internship opportunities** 
 ### B.Tech in Computer Science & Engineering
 
 **Indian Institute of Information Technology, Bhagalpur**
-
----
-
-## 💻 What I Work On
-
-- 🚀 Full-Stack Web Applications
-- ⚙️ Backend & REST API Development
-- 🧩 Data Structures & Algorithms
-- 🏗️ System & Distributed Systems Design
-- 🗄️ Database & Transaction Systems
-- ☁️ Cloud & DevOps
-- 🤖 Machine Learning & Generative AI
-- 🌍 Open-Source Development
-- 🧪 Competitive Programming
-
----
-
-## 🏆 Competitive Programming
-
-<div align="center">
-
-<a href="https://leetcode.com/sp2002rk">
-<img src="https://img.shields.io/badge/LeetCode-1873-orange?style=for-the-badge&logo=leetcode&logoColor=white" />
-</a>
-
-<a href="https://codechef.com/users/sp2002rk">
-<img src="https://img.shields.io/badge/CodeChef-1867-brown?style=for-the-badge&logo=codechef&logoColor=white" />
-</a>
-
-<a href="https://codeforces.com/profile/sp2002rk">
-<img src="https://img.shields.io/badge/Codeforces-Competitive%20Programming-blue?style=for-the-badge&logo=codeforces&logoColor=white" />
-</a>
-
-</div>
-
-### 📈 Problem Solving
-
-- **500+** problems solved on LeetCode
-- **LeetCode Max Rating:** 1978
-- **CodeChef Rating:** 1945
-- **CodeChef:** 4★
-- Regular participant in competitive programming contests
-- Strong focus on **DSA, problem solving, and algorithmic optimization**
-
----
-
-## 🚀 Featured Projects
-
-### 🏦 Bank Transaction System
-
-A backend-focused transaction system designed around secure financial operations and reliable transaction processing.
-
-**Tech:** Node.js • Express.js • MongoDB • JWT • bcrypt • Nodemailer
-
-- Secure authentication and authorization
-- Transaction management
-- Idempotent transaction processing
-- Ledger-based transaction design
-- Email-based notifications
-
----
-
-### ⚡ Distributed Raft Consensus Engine
-
-A distributed systems project implementing the **Raft consensus algorithm**.
-
-**Tech:** Go • TCP/RPC • BoltDB • Docker
-
-- Leader election
-- Log replication
-- Persistent state
-- Distributed node communication
-- Fault-tolerant consensus
-- Containerized multi-node execution
-
----
-
-### 📝 Blog Management Platform
-
-A full-stack blogging platform supporting content creation and user authentication.
-
-**Tech:** MERN • Gemini API • MongoDB • JWT • ImageKit
-
-- Blog creation and management
-- Authentication and authorization
-- Comments and interactions
-- Draft management
-- Image upload and processing
-
----
-
-### 🎵 Full-Stack Music Streaming Platform
-
-A modern MERN-based music streaming application focused on local audio playback and a responsive user experience.
-
-**Tech:** React • Vite • Node.js • Express • MongoDB • Tailwind CSS
-
-- JWT authentication
-- User accounts
-- Music library
-- Audio playback
-- Playlist functionality
-- Responsive modern UI
-
----
-
-## 🌍 Open Source
-
-I enjoy contributing to open-source projects and solving real-world engineering problems.
-
-### 🔥 ImprovedTube
-
-An open-source project used by **850K+ users**.
-
-Contributions include:
-
-- Bug fixes
-- Feature improvements
-- UI/UX improvements
-- Issue resolution
-- Pull requests across multiple areas of the project
-
----
 
 ## 📊 GitHub Stats
 
@@ -285,19 +185,3 @@ Contributions include:
 </div>
 
 ---
-
-## 🎯 Current Focus
-
-```text
-DSA & Competitive Programming
-        ↓
-Backend Engineering
-        ↓
-Distributed Systems
-        ↓
-System Design
-        ↓
-Full-Stack Development
-        ↓
-Open Source
-```

@@ -36,45 +36,14 @@ I’m currently seeking **SDE / Software Engineering internship opportunities** 
 
 ## 🛠️ Tech Stack
 
-### 👨💻 Programming Languages
-
-<p align="left">
-
-<img src="https://skillicons.dev/icons?i=cpp,c,js,python" />
-
-</p>
-
-### 🌐 Frontend Development
-
-<p align="left">
-
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,vite,redux" />
-
-</p>
-
-### ⚙️ Backend Development
-
-<p align="left">
-
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
-
-</p>
-
-### 🗄️ Databases
-
-<p align="left">
-
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis" />
-
-</p>
-
-### ☁️ Cloud, DevOps & Tools
-
-<p align="left">
-
-<img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,bash,postman,vercel" />
-
-</p>
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=cpp,c,go,python,js,ts" height="32" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,redux,vite,tailwind,html,css" height="32" /> |
+| **Backend & Systems** | <img src="https://skillicons.dev/icons?i=nodejs,express" height="32" /> &nbsp; `gRPC` · `REST APIs` · `Socket.io` · `LangGraph` · `LangChain` |
+| **Databases & Caching** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis" height="32" /> |
+| **Cloud, DevOps & Tools** | <img src="https://skillicons.dev/icons?i=docker,aws,git,github,linux,bash,postman,vercel" height="32" /> |
+| **Core CS** | `DSA` · `System Design (HLD/LLD)` · `Distributed Systems` · `DBMS & ACID` · `OS` · `Computer Networks` |
 
 ### 🧠 Core Computer Science
 
